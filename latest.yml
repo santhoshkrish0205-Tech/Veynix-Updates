@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: Veynix-Billing-Setup-1.0.0.exe
+    sha512: jAQN6amtZ+QXSwjNlujSYYu61UZq/vDajD2dXYN0DY7EuZFytXZpax9eaIVHEZErRZSmwrm/rrdsexHpP3wghg==
+    size: 166440896
+path: Veynix-Billing-Setup-1.0.0.exe
+sha512: jAQN6amtZ+QXSwjNlujSYYu61UZq/vDajD2dXYN0DY7EuZFytXZpax9eaIVHEZErRZSmwrm/rrdsexHpP3wghg==
+releaseDate: '2026-07-27T06:59:39.441Z'
